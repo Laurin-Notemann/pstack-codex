@@ -3,8 +3,8 @@
 This Codex port tracks Lauren Tan's MIT-licensed `pstack` plugin from the official
 [`cursor/plugins`](https://github.com/cursor/plugins/tree/main/pstack) repository.
 
-- Upstream version: `0.15.46`
-- Upstream commit: `0b46ec399d55f2829e88822998f53b84944837d3`
+- Upstream version: `0.15.51`
+- Upstream commit: `aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb`
 - Upstream subtree: `pstack/`
 - Port target: Codex skills, subagent collaboration tools, local session records,
   Codex goals/automations, and Codex-native browser/computer-use verification.

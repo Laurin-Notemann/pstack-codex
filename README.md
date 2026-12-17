@@ -48,7 +48,7 @@ after installing the Bun helper dependencies below. The bot UI ships a tested
 loopback HTTP-to-Codex bridge, and Benny ships a tested durable polling ledger;
 neither starts automatically on installation.
 
-Helper-script tests require Bun and Node 22.15 or later. The statechart suite also exercises TLC/Java and Pele PNG rendering when their dependencies are available; unavailable optional dependencies are reported as skipped tests. Run `node plugins/pstack/skills/statechart/scripts/statechart.mjs --help` for setup, including `TLA2TOOLS` and `JAVA` overrides. Rendering downloads pinned npm packages into the user cache, outside the plugin.
+Helper-script tests require Bun and Node 22.15 or later. The statechart suite also exercises TLC/Java and Pele PNG rendering when their dependencies are available; unavailable optional dependencies are reported as skipped tests. Run `plugins/pstack/skills/statechart/scripts/statechart --help` for setup, including `TLA2TOOLS` and `JAVA` overrides. Lean 4 proof charts need Lean `v4.34.1` (`LEAN_SYSROOT`, `PATH`, or mise `http:lean`); without it the live Lean tests skip. Rendering downloads pinned npm packages into the user cache, outside the plugin.
 
 Install the Bun test dependencies:
 
@@ -78,4 +78,4 @@ The audit fetches upstream Git objects and prints pstack-only changes since the 
 
 ## License and attribution
 
-MIT. Original pstack copyright © 2026 Lauren Tan; original license is retained in [LICENSE](LICENSE) and the plugin. Codex adaptation changes are distributed under the same license. Upstream version: 0.15.46, source commit `0b46ec399d55f2829e88822998f53b84944837d3`.
+MIT. Original pstack copyright © 2026 Lauren Tan; original license is retained in [LICENSE](LICENSE) and the plugin. Codex adaptation changes are distributed under the same license. Upstream version: 0.15.51, source commit `aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb`.

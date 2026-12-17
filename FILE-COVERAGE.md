@@ -1,6 +1,6 @@
 # Upstream file coverage
 
-Pinned source: `0b46ec399d55f2829e88822998f53b84944837d3`.
+Pinned source: `aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb`.
 
 Every source file is checked; content adaptation is not a claim of tested runtime equivalence.
 
@@ -66,6 +66,7 @@ Every source file is checked; content adaptation is not a claim of tested runtim
 | `skills/maintain-verification-skill/SKILL.md` | `plugins/pstack/skills/maintain-verification-skill/SKILL.md` | adapted |
 | `skills/make-bot-ui/SKILL.md` | `plugins/pstack/skills/make-bot-ui/SKILL.md` | adapted |
 | `skills/no-comments/SKILL.md` | `plugins/pstack/skills/no-comments/SKILL.md` | adapted |
+| `skills/no-prose/SKILL.md` | `plugins/pstack/skills/no-prose/SKILL.md` | adapted |
 | `skills/poteto-help/SKILL.md` | `plugins/pstack/skills/poteto-help/SKILL.md` | adapted |
 | `skills/poteto-help/references/prompting.md` | `plugins/pstack/skills/poteto-help/references/prompting.md` | adapted |
 | `skills/poteto-help/references/recipes.md` | `plugins/pstack/skills/poteto-help/references/recipes.md` | adapted |
@@ -136,6 +137,7 @@ Every source file is checked; content adaptation is not a claim of tested runtim
 | `skills/principle-type-system-discipline/SKILL.md` | `plugins/pstack/skills/principle-type-system-discipline/SKILL.md` | adapted |
 | `skills/recall/SKILL.md` | `plugins/pstack/skills/recall/SKILL.md` | adapted |
 | `skills/reflect/SKILL.md` | `plugins/pstack/skills/reflect/SKILL.md` | adapted |
+| `skills/reframe/SKILL.md` | `plugins/pstack/skills/reframe/SKILL.md` | adapted |
 | `skills/setup-pstack/SKILL.md` | `plugins/pstack/skills/setup-pstack/SKILL.md` | adapted |
 | `skills/sharpen/SKILL.md` | `plugins/pstack/skills/sharpen/SKILL.md` | adapted |
 | `skills/show-me-your-work/SKILL.md` | `plugins/pstack/skills/show-me-your-work/SKILL.md` | adapted |
@@ -159,6 +161,28 @@ Every source file is checked; content adaptation is not a claim of tested runtim
 | `skills/statechart/scripts/ir.ts` | `plugins/pstack/skills/statechart/scripts/ir.ts` | retained verbatim |
 | `skills/statechart/scripts/janitor.ts` | `plugins/pstack/skills/statechart/scripts/janitor.ts` | retained verbatim |
 | `skills/statechart/scripts/kill.ts` | `plugins/pstack/skills/statechart/scripts/kill.ts` | retained verbatim |
+| `skills/statechart/scripts/lean/Extract.lean` | `plugins/pstack/skills/statechart/scripts/lean/Extract.lean` | retained verbatim |
+| `skills/statechart/scripts/lean/backends/lemma-chart.ts` | `plugins/pstack/skills/statechart/scripts/lean/backends/lemma-chart.ts` | retained verbatim |
+| `skills/statechart/scripts/lean/backends/mermaid.ts` | `plugins/pstack/skills/statechart/scripts/lean/backends/mermaid.ts` | retained verbatim |
+| `skills/statechart/scripts/lean/backends/proof-chart.ts` | `plugins/pstack/skills/statechart/scripts/lean/backends/proof-chart.ts` | retained verbatim |
+| `skills/statechart/scripts/lean/backends/report.ts` | `plugins/pstack/skills/statechart/scripts/lean/backends/report.ts` | retained verbatim |
+| `skills/statechart/scripts/lean/frontends/facts.ts` | `plugins/pstack/skills/statechart/scripts/lean/frontends/facts.ts` | retained verbatim |
+| `skills/statechart/scripts/lean/frontends/view.ts` | `plugins/pstack/skills/statechart/scripts/lean/frontends/view.ts` | retained verbatim |
+| `skills/statechart/scripts/lean/ir.ts` | `plugins/pstack/skills/statechart/scripts/lean/ir.ts` | retained verbatim |
+| `skills/statechart/scripts/lean/passes/attribute.ts` | `plugins/pstack/skills/statechart/scripts/lean/passes/attribute.ts` | retained verbatim |
+| `skills/statechart/scripts/lean/passes/blocks.ts` | `plugins/pstack/skills/statechart/scripts/lean/passes/blocks.ts` | retained verbatim |
+| `skills/statechart/scripts/lean/passes/budget.ts` | `plugins/pstack/skills/statechart/scripts/lean/passes/budget.ts` | retained verbatim |
+| `skills/statechart/scripts/lean/passes/check.ts` | `plugins/pstack/skills/statechart/scripts/lean/passes/check.ts` | retained verbatim |
+| `skills/statechart/scripts/lean/passes/contract.ts` | `plugins/pstack/skills/statechart/scripts/lean/passes/contract.ts` | retained verbatim |
+| `skills/statechart/scripts/lean/passes/fold.ts` | `plugins/pstack/skills/statechart/scripts/lean/passes/fold.ts` | retained verbatim |
+| `skills/statechart/scripts/lean/passes/inline.ts` | `plugins/pstack/skills/statechart/scripts/lean/passes/inline.ts` | retained verbatim |
+| `skills/statechart/scripts/lean/passes/mark.ts` | `plugins/pstack/skills/statechart/scripts/lean/passes/mark.ts` | retained verbatim |
+| `skills/statechart/scripts/lean/passes/reduce.ts` | `plugins/pstack/skills/statechart/scripts/lean/passes/reduce.ts` | retained verbatim |
+| `skills/statechart/scripts/lean/passes/trust.ts` | `plugins/pstack/skills/statechart/scripts/lean/passes/trust.ts` | retained verbatim |
+| `skills/statechart/scripts/lean/passes/view-lemmas.ts` | `plugins/pstack/skills/statechart/scripts/lean/passes/view-lemmas.ts` | retained verbatim |
+| `skills/statechart/scripts/lean/pipeline.ts` | `plugins/pstack/skills/statechart/scripts/lean/pipeline.ts` | retained verbatim |
+| `skills/statechart/scripts/lean/run.ts` | `plugins/pstack/skills/statechart/scripts/lean/run.ts` | retained verbatim |
+| `skills/statechart/scripts/lean/toolchain.ts` | `plugins/pstack/skills/statechart/scripts/lean/toolchain.ts` | retained verbatim |
 | `skills/statechart/scripts/package.json` | `plugins/pstack/skills/statechart/scripts/package.json` | adapted |
 | `skills/statechart/scripts/passes/annotate.ts` | `plugins/pstack/skills/statechart/scripts/passes/annotate.ts` | retained verbatim |
 | `skills/statechart/scripts/passes/label.ts` | `plugins/pstack/skills/statechart/scripts/passes/label.ts` | retained verbatim |
@@ -543,6 +567,72 @@ Every source file is checked; content adaptation is not a claim of tested runtim
 | `skills/statechart/scripts/test/grid/sany.out` | `plugins/pstack/skills/statechart/scripts/test/grid/sany.out` | retained verbatim |
 | `skills/statechart/scripts/test/java.ts` | `plugins/pstack/skills/statechart/scripts/test/java.ts` | retained verbatim |
 | `skills/statechart/scripts/test/labels.ts` | `plugins/pstack/skills/statechart/scripts/test/labels.ts` | retained verbatim |
+| `skills/statechart/scripts/test/lean-attribute.test.ts` | `plugins/pstack/skills/statechart/scripts/test/lean-attribute.test.ts` | retained verbatim |
+| `skills/statechart/scripts/test/lean-cli.test.ts` | `plugins/pstack/skills/statechart/scripts/test/lean-cli.test.ts` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/BranchFold/BranchFold.lean` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/BranchFold/BranchFold.lean` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/BranchFold/expected.exit` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/BranchFold/expected.exit` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/BranchFold/facts.json` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/BranchFold/facts.json` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/BranchFold/lemmas.mmd` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/BranchFold/lemmas.mmd` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/BranchFold/proof.mmd` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/BranchFold/proof.mmd` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/BranchFold/report.md` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/BranchFold/report.md` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/Clean/Clean.lean` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/Clean/Clean.lean` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/Clean/expected.exit` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/Clean/expected.exit` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/Clean/facts.json` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/Clean/facts.json` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/Clean/lemmas.mmd` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/Clean/lemmas.mmd` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/Clean/proof.mmd` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/Clean/proof.mmd` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/Clean/report.md` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/Clean/report.md` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/CustomAxiom/CustomAxiom.lean` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/CustomAxiom/CustomAxiom.lean` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/CustomAxiom/expected.exit` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/CustomAxiom/expected.exit` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/CustomAxiom/facts.json` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/CustomAxiom/facts.json` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/CustomAxiom/lemmas.mmd` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/CustomAxiom/lemmas.mmd` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/CustomAxiom/proof.mmd` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/CustomAxiom/proof.mmd` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/CustomAxiom/report.md` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/CustomAxiom/report.md` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/EquationArms/EquationArms.lean` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/EquationArms/EquationArms.lean` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/EquationArms/expected.exit` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/EquationArms/expected.exit` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/EquationArms/facts.json` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/EquationArms/facts.json` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/EquationArms/lemmas.mmd` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/EquationArms/lemmas.mmd` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/EquationArms/proof.mmd` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/EquationArms/proof.mmd` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/EquationArms/report.md` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/EquationArms/report.md` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/ErrorTactic/ErrorTactic.lean` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/ErrorTactic/ErrorTactic.lean` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/ErrorTactic/expected.exit` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/ErrorTactic/expected.exit` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/ErrorTactic/facts.json` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/ErrorTactic/facts.json` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/ErrorTactic/lemmas.mmd` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/ErrorTactic/lemmas.mmd` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/ErrorTactic/proof.mmd` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/ErrorTactic/proof.mmd` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/ErrorTactic/report.md` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/ErrorTactic/report.md` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/InlineSubproof/InlineSubproof.lean` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/InlineSubproof/InlineSubproof.lean` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/InlineSubproof/expected.exit` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/InlineSubproof/expected.exit` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/InlineSubproof/facts.json` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/InlineSubproof/facts.json` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/InlineSubproof/lemmas.mmd` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/InlineSubproof/lemmas.mmd` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/InlineSubproof/proof.mmd` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/InlineSubproof/proof.mmd` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/InlineSubproof/report.md` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/InlineSubproof/report.md` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/Mutual/Mutual.lean` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/Mutual/Mutual.lean` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/Mutual/expected.exit` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/Mutual/expected.exit` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/Mutual/facts.json` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/Mutual/facts.json` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/Mutual/lemmas.mmd` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/Mutual/lemmas.mmd` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/Mutual/proof.mmd` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/Mutual/proof.mmd` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/Mutual/report.md` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/Mutual/report.md` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/NativeDecide/NativeDecide.lean` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/NativeDecide/NativeDecide.lean` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/NativeDecide/expected.exit` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/NativeDecide/expected.exit` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/NativeDecide/facts.json` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/NativeDecide/facts.json` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/NativeDecide/lemmas.mmd` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/NativeDecide/lemmas.mmd` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/NativeDecide/proof.mmd` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/NativeDecide/proof.mmd` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/NativeDecide/report.md` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/NativeDecide/report.md` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/TermMode/TermMode.lean` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/TermMode/TermMode.lean` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/TermMode/expected.exit` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/TermMode/expected.exit` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/TermMode/facts.json` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/TermMode/facts.json` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/TermMode/lemmas.mmd` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/TermMode/lemmas.mmd` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/TermMode/report.md` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/TermMode/report.md` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/WithSorry/WithSorry.lean` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/WithSorry/WithSorry.lean` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/WithSorry/expected.exit` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/WithSorry/expected.exit` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/WithSorry/facts.json` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/WithSorry/facts.json` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/WithSorry/lemmas.mmd` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/WithSorry/lemmas.mmd` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/WithSorry/proof.mmd` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/WithSorry/proof.mmd` | retained verbatim |
+| `skills/statechart/scripts/test/lean-corpus/WithSorry/report.md` | `plugins/pstack/skills/statechart/scripts/test/lean-corpus/WithSorry/report.md` | retained verbatim |
+| `skills/statechart/scripts/test/lean-deps.test.ts` | `plugins/pstack/skills/statechart/scripts/test/lean-deps.test.ts` | retained verbatim |
+| `skills/statechart/scripts/test/lean-live.test.ts` | `plugins/pstack/skills/statechart/scripts/test/lean-live.test.ts` | retained verbatim |
+| `skills/statechart/scripts/test/lean-render.test.ts` | `plugins/pstack/skills/statechart/scripts/test/lean-render.test.ts` | retained verbatim |
+| `skills/statechart/scripts/test/lean-steps.test.ts` | `plugins/pstack/skills/statechart/scripts/test/lean-steps.test.ts` | retained verbatim |
+| `skills/statechart/scripts/test/lean-view.test.ts` | `plugins/pstack/skills/statechart/scripts/test/lean-view.test.ts` | retained verbatim |
 | `skills/statechart/scripts/test/messages.test.ts` | `plugins/pstack/skills/statechart/scripts/test/messages.test.ts` | retained verbatim |
 | `skills/statechart/scripts/test/pipeline.test.ts` | `plugins/pstack/skills/statechart/scripts/test/pipeline.test.ts` | retained verbatim |
 | `skills/statechart/scripts/test/plain-tlc.test.ts` | `plugins/pstack/skills/statechart/scripts/test/plain-tlc.test.ts` | retained verbatim |

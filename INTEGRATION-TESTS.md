@@ -3,6 +3,14 @@
 These results distinguish real host/service tests from local fixture coverage.
 They do not certify arbitrary production repositories or connected services.
 
+## Observed on 2026-12-17 (UTC)
+
+Ported upstream 0.15.51 at `aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb` from 0.15.46 using the pstack-only update procedure. Added Codex entrypoints for `$no-prose` and `$reframe`, the Eval playbook controls, and the `$statechart` Lean 4 mode.
+
+- `scripts/test.sh` passes: package preflight covers 62 skills and all 643 upstream files; documentation checks resolve 263 relative links and name all 38 commands in the guide. Node helper tests, 54 Bun tests and the watch-pr typecheck pass. `no-prose`, `reframe` and `statechart` pass skill-creator validation.
+- The statechart suite ran on Node 24.22.1 with Lean 4.34.1 (`LEAN_SYSROOT`), TLC 1.7.4 (checksum verified) and Java 17: all 491 tests pass with none skipped, including the live Lean corpus parity tests. Without those tools `scripts/test.sh` skips 88 of them.
+- This is source-package and local-helper validation. No fresh Codex installation or model-driven `$no-prose`, `$reframe` or Lean chart run was tested.
+
 ## Observed on 2026-10-23 (America/Los_Angeles)
 
 Ported upstream 0.15.32 at `e73df471cd4bd918367e99f3dd9c51bd53ddf5f0` using the pstack-only update procedure. Added Codex entrypoints for `$statechart` and `$ketchup-video`, and reconciled all upstream changes since 0.15.29.
